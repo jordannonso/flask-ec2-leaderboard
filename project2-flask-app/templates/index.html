@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Leaderboard</title>
+</head>
+<body>
+    <h1>Submit Your Score</h1>
+
+    <form method="POST">
+        <input type="number" name="score" placeholder="Enter score" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p>{{ message }}</p>
+
+    <h2>Top 5 High Scores:</h2>
+    <ul>
+        {% for score in highscores %}
+            <li>{{ score }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
